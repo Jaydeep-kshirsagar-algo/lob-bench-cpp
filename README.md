@@ -21,3 +21,4 @@ Both implementations produce the exact same `131,883` trades on a deterministic 
 ```bash
 g++ -std=c++17 -O3 -Wall -Wextra main.cpp -o lob_bench
 ./lob_bench
+```
